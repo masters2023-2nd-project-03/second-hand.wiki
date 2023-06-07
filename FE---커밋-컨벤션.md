@@ -20,6 +20,6 @@ PREFIX: 커밋 타이틀 (#이슈번호)
 ```
 <img width="687" alt="image" src="https://github.com/masters2023-2nd-project-03/second-hand/assets/109648042/2d83c731-bcf8-488d-9efc-0ec99fa73be5">
 
-❗️ PREFIX는 대문자로 사용하고 스페이스 없이 : 붙일 것  
+❗️ PREFIX는 대문자로 사용하고 스페이스 없이 `:` 붙일 것  
 ❗️ 커밋 타이틀은 간단 명료하게 작성하고 **이슈번호**를 반드시 붙일 것  
 ❗️ 기능 설명 등의 내용은 본문에 작성 할 것
