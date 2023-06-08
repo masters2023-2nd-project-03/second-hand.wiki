@@ -19,7 +19,7 @@ const MyComponent = () => {
 
 export default MyComponent;
 ```
-## 3. ('react' 같이) 내장 -> 외부 (서드파티 노트 모듈) -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
+## 3. ('react' 같이) 내장 -> 외부 (서드파티 모듈) -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
 ```
 import React, { useState, useEffect, useCallback } from "react";
 import { useSelector, useDispatch } from "react-redux";
