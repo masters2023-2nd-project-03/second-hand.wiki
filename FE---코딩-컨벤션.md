@@ -20,8 +20,7 @@ const MyComponent = () => {
 export default MyComponent;
 ```
 
-## 4. 스타일 제어는 `Styled-component` 라이브러리를 활용합니다. 
-### S-dot 네이밍 방식을 사용합니다.
+## 4. Styled Component는 S-dot 네이밍 컨벤션을 따릅니다.
 
 ```jsx
 // MainPage/index.jsx
