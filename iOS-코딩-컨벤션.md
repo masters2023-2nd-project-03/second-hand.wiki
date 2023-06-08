@@ -1,6 +1,6 @@
 ## 1. 약어 사용을 지양한다.
 
-[[Swift-API-Design-guidelines/naming/use-terminology-well](https://cozzin.gitbook.io/swift-api-design-guidelines/naming/use-terminology-well)](https://cozzin.gitbook.io/swift-api-design-guidelines/naming/use-terminology-well)
+[Swift-API-Design-guidelines/naming/use-terminology-well](https://cozzin.gitbook.io/swift-api-design-guidelines/naming/use-terminology-well)
 
 - 최대한 한눈에 잘 알아볼 수 있도록 단어나 구절을 풀어서 사용한다.
 
@@ -74,8 +74,8 @@ import Toaster
 - 객체지향을 의식적으로 연습하기 위해 함수는 10줄, 하나의 타입은 200줄을 갖도록 한다.
     - 만약 함수가 10줄, 타입이 200줄을 넘어간다면 함수를 나눌 수 있는지, 타입을 나눌 수 있는지 고민한다.
 - 관련 SwiftLint Rule
-- [[type-body-length](https://realm.github.io/SwiftLint/type_body_length.html)](https://realm.github.io/SwiftLint/type_body_length.html)
-- [[function-body-length](https://realm.github.io/SwiftLint/function_body_length.html)](https://realm.github.io/SwiftLint/function_body_length.html)
+- [type-body-length](https://realm.github.io/SwiftLint/type_body_length.html)
+- [function-body-length](https://realm.github.io/SwiftLint/function_body_length.html)
 
 ## 8. 메서드 호출 시 파라미터가 4개 이상이라면 라인을 구분해서 쓴다.
 
@@ -127,5 +127,5 @@ opt_in_rules:
 
 ### 참고
 
-- [[swift-api-design-guidelines](https://cozzin.gitbook.io/swift-api-design-guidelines/)](https://cozzin.gitbook.io/swift-api-design-guidelines/)
-- [[StyleShare/swift-style-guide](https://github.com/StyleShare/swift-style-guide)](https://github.com/StyleShare/swift-style-guide)
+- [swift-api-design-guidelines](https://cozzin.gitbook.io/swift-api-design-guidelines/)
+- [StyleShare/swift-style-guide](https://github.com/StyleShare/swift-style-guide)
