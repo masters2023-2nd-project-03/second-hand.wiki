@@ -1,15 +1,14 @@
 # 코드 컨벤션
 
-## 1. `표현식 함수` 및 `람다 표기법`을 사용합니다. 그리고 props는 `구조 분해할당`을 사용합니다.
+## 1. 항상 arrow function을 사용합니다.(function 키워드 ❌) 그리고 props는 구조 분해할당을 사용합니다.
 ```jsx
-const Button = ({name, _onClick}) => {
+const Button = ({name, onClick}) => {
 ...
 }
 ```
-## 2. ES module에서 export는 `export default`를 사용합니다.
-```jsx
-import React from 'react';
 
+## 3. `import React from ‘react’`를 쓰지 않습니다. 그리고 `export`가 아닌 `export default`를 사용합니다.
+```jsx
 const MyComponent = () => {
   return (
     <div>
@@ -21,7 +20,7 @@ const MyComponent = () => {
 export default MyComponent;
 ```
 
-## 3. 스타일 제어는 `Styled-component` 라이브러리를 활용합니다. 
+## 4. 스타일 제어는 `Styled-component` 라이브러리를 활용합니다. 
 ### S-dot 네이밍 방식을 사용합니다.
 
 ```jsx
