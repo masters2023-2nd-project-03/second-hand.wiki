@@ -1,12 +1,12 @@
 # 코드 컨벤션
 
-### 1. `표현식 함수` 및 `람다 표기법`을 사용합니다. 그리고 props는 `구조 분해할당`을 사용합니다.
+## 1. `표현식 함수` 및 `람다 표기법`을 사용합니다. 그리고 props는 `구조 분해할당`을 사용합니다.
 ```jsx
 const Button = ({name, _onClick}) => {
 ...
 }
 ```
-### 2. ES module에서 export는 `export default`를 사용합니다.
+## 2. ES module에서 export는 `export default`를 사용합니다.
 ```jsx
 import React from 'react';
 
@@ -21,44 +21,70 @@ const MyComponent = () => {
 export default MyComponent;
 ```
 
-### 3. 스타일 제어는 `Styled-component` 라이브러리를 활용합니다. 
+## 3. 스타일 제어는 `Styled-component` 라이브러리를 활용합니다. 
+### S-dot 네이밍 방식을 사용합니다.
+
 ```jsx
-import styled from 'styled-components';
+// MainPage/index.jsx
+import * as S from ./styles.js;
 
-// 스타일드 컴포넌트로 만들 컴포넌트
-const StyledButton = styled.button`
-  background-color: ${(props) => props.theme.primaryColor};
-  color: ${(props) => props.theme.textColor};
-  font-size: 16px;
-  padding: 10px 20px;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
+const MainPage = () => {
+	return (
+    	<S.MainPageLayout>
+      		<S.Header>
+      			<S.HeaderTitle>메인 페이지</HeaderTitle>
+      			<S.HeaderNav>
+      				<S.HeaderNavList>
+      					// active속성을 props로 전달해서 css를 설정
+      					<S.HeaderNavItem active>홈</S.HeaderNavItem>
+      					<S.HeaderNavItem>메뉴1</S.HeaderNavItem>
+      					<S.HeaderNavItem>메뉴2</S.HeaderNavItem>
+      				</S.HeaderNavList>
+      			</S.HeaderNav>
+      		</S.Header>
+      		<S.Content>
+      			<SlideContent>
+      				<ContentItem>1</S.ContentItem>
+      				<ContentItem>2</S.ContentItem>
+      				<ContentItem>3</S.ContentItem>
+      			</SlideContent>
+      		</S.Content>
+      		<S.Footer>
+      			하단 내용
+      		</S.Footer>
+      	</S.MainPageLayout>
+    )
+}
+  
+// MainPage/styles.js
+
+export const MainPageLayout = styled.div``;
+export const Header = styled.header``;
+export const HeaderTitle = styled.h1``;
+export const HeaderNav = styled.nav``;
+export const HeaderNavList = styled.ul``;
+export const HeaderNavItem = styled.li`
+	color: ${({active}) => active ? 'blue' : '#fff'}
 `;
+export const Content = styled.nav``;
+export const Footer = styled.footer``;
 
-// 테마 인터페이스
-interface Theme {
-  primaryColor: string;
-  textColor: string;
+// components/SlideContent/index.jsx
+export const ContentItem = ({children}) => {
+	return (
+    	<ContentItemLayout>
+     		{children}
+      	</ContentItemLayout>
+    )
 }
 
-// 테마 객체
-const theme: Theme = {
-  primaryColor: 'blue',
-  textColor: 'white',
-};
-
-// 컴포넌트 사용 예제
-const App: React.FC = () => {
-  return (
-    <ThemeProvider theme={theme}>
-      <div>
-        <StyledButton>Click me</StyledButton>
-      </div>
-    </ThemeProvider>
-  );
-};
-
-export default App;
-
+const SlideContent = (props) => {
+  	const { children } = props;
+  
+	return (
+    	<SlideContentLayout>
+      		{children}
+      	</SlideContentLayout>
+    )
+}
 ```
