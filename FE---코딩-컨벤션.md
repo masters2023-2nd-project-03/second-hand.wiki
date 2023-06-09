@@ -1,13 +1,13 @@
 # 코드 컨벤션
 
-## 1. 항상 arrow function을 사용합니다.(function 키워드 ❌) 그리고 props는 구조 분해할당을 사용합니다.
+### 1. 항상 arrow function을 사용합니다.(function 키워드 ❌) 그리고 props는 구조 분해할당을 사용합니다.
 ```jsx
 const Button = ({name, onClick}) => {
 ...
 }
 ```
 
-## 2. `import React from ‘react’`를 쓰지 않습니다. 그리고 `export`가 아닌 `export default`를 사용합니다.
+### 2. `import React from ‘react’`를 쓰지 않습니다. 그리고 `export`가 아닌 `export default`를 사용합니다.
 ```jsx
 const MyComponent = () => {
   return (
@@ -19,7 +19,7 @@ const MyComponent = () => {
 
 export default MyComponent;
 ```
-## 3. ('react' 같이) 내장 -> 외부 (서드파티 모듈) -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
+### 3. ('react' 같이) 내장 -> 외부 (서드파티 모듈) -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
 ```
 import React, { useState, useEffect, useCallback } from "react";
 import { useSelector, useDispatch } from "react-redux";
