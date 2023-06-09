@@ -1,25 +1,20 @@
 # 폴더 구조 
 
-### **모든 폴더명과 파일명은 kebab-case로 작성합니다.**
-
 ```jsx
 - src/
 --- components/
------ app/
+----- App/
 ------- index.ts
-------- component.tsx
 ------- style.ts
------ list/
+----- List/
 ------- index.ts
-------- component.tsx
 ------- style.ts
------ list-item/
+----- ListItem/
 ------- index.ts
-------- component.tsx
 ------- style.ts
 --- hooks/
------ use-click-outside.ts
------ use-scroll-detect.ts
+----- useClickOutside.ts
+----- useScrollDetect.ts
 --- context/
 ----- session.ts
 ```
