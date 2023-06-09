@@ -24,51 +24,54 @@
 	│   └── UseCase
 	│	  │── Home
         │ 	  │     └── Entity
+        │ 	  │ 
 	│	  │── SaleHistory
         │ 	  │     └── Entity
+        │ 	  │ 
 	│	  │── WatchList	
         │ 	  │     └── Entity			
+        │ 	  │ 
 	│         │── Chat
         │         │     └── Entity
+        │ 	  │ 
         │         └── Account				
         │               └── Entity
         |── Presentation
         │      │
         │      │── Home
-        │      │      │── ViewModel
-        │      │      │── View
-	│      │      └── ViewController
+        │      │      └── ViewModel
+        │      │ 
         │      │── SaleHistory
-        │      │      │── ViewModel
-        │      │      │── View
-	│      │      └── ViewController
+        │      │      └── ViewModel
+        │      │
         │      │── WatchList
-        │      │      │── ViewModel
-        │      │      │── View
-	│      │      └── ViewController
+        │      │      └── ViewModel
+        │      │
         │      │── Chat
-        │      │      │── ViewModel
-        │      │      │── View
-	│      │      └── ViewController
+        │      │      └── ViewModel
+        │      │
         │      └── Account
-	│	      │── ViewModel
-	│	      │── View
-	│	      └── ViewController
+        │             └── ViewModel
         └── UI
              │── Launch
              │      └── View
+             │      
 	     │── Home
              │      │── View
 	     │	    └── ViewController
+             │
 	     │── SaleHistory
              │      │── View
 	     │	    └── ViewController
+             │
 	     │── WatchList
              │      │── View
 	     │	    └── ViewController
+             │
 	     │── Chat
              │      │── View
 	     │	    └── ViewController
+             │
 	     └── Account
                     │── View
 		    └── ViewController
