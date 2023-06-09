@@ -1,1 +1,1 @@
-ERD 그림 첨부
+![image](https://github.com/masters2023-2nd-project-03/second-hand/assets/20828490/7260c07c-8901-4846-9a2f-6a8f5a8ad2b1)
