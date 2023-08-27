@@ -19,26 +19,21 @@ const MyComponent = () => {
 
 export default MyComponent;
 ```
-### 3. ('react' 같이) 내장 -> 외부 (서드파티 모듈) -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
+### 3. ('react' 같이) 내장 -> API 요청 관련 파일 -> 내부 순으로 import 문의 순서를 유지합니다. 각 항목별로 줄바꿈을 통해 구분합니다.
 ```
 import React, { useState, useEffect, useCallback } from "react";
 import { useSelector, useDispatch } from "react-redux";
 
-import { Formik } from "formik";
-import axios from 'axios';
-import Typography from "@material-ui/core/Typography";
-import Divider from "@material-ui/core/Divider";
-import Box from "@material-ui/core/Box";
-import DialogActions from "@material-ui/core/DialogActions";
-import Grid from "@material-ui/core/Grid";
-import { DatePicker } from "@material-ui/pickers";
+import { ACCESS_TOKEN } from '../../constants/login';
+import useAsync from '../../hooks/useAsync';
+import { getCategory } from '../../api/category';
 
-import { getServiceURL } from '../../utils/getServiceURL";
-import { sectionTitleEnum } from "../../constants";
-import CustomButton from "../components/CustomButton";
-import Title from "../components/Title";
-import Navigation from "../components/Navigation";
-import Paragraph from "../components/Paragraph";
+import * as S from './styles';
+import { Category, Item } from '../../constants/types';
+import { getWatchProducts } from '../../api/product';
+import { ITEM_DETAIL } from '../../constants/routeUrl';
+import NavBarTitle from '../../components/NavBarTitle';
+import SecondHandItem from '../../components/SecondHandItem';
 ```
 
 
